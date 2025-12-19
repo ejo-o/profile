@@ -1,0 +1,331 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+body {
+  background-color: #e8c1c3;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  max-width: 1280px;
+  margin: 0 auto;
+  gap: 50px;
+  padding: 40px;
+  background-color: #fff0c1;
+  justify-content: center;
+  flex-direction: column;
+}
+/* 상단 구역 */
+.top-area {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 3px solid #41390e;
+  padding: 50px;
+  gap: 50px;
+}
+
+.img-wrap {
+  width: 500px;
+  height: 80%;
+}
+.img-wrap img {
+  width: 400px;
+  margin: auto;
+  display: block;
+  border-radius: 5%;
+}
+
+.top-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 50px 0;
+}
+.top-sub-content {
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  line-height: 1.5;
+  gap: 10px;
+}
+.name {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.name::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #eba6aa;
+  margin-top: 10px;
+}
+/* 중간 구역 */
+.center-area {
+  display: flex;
+  gap: 50px;
+  width: 100%;
+}
+
+/* education */
+.education-wrap {
+  flex: 1;
+  display: flex;
+  background-color: #ffffff;
+  border: 3px solid #41390e;
+  padding: 50px;
+  flex-direction: column;
+  gap: 35px;
+}
+.education {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.education::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #eba6aa;
+  margin-top: 10px;
+}
+.education-list-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.education-list {
+  display: flex;
+  flex: 1;
+  gap: 60px;
+}
+
+.list-left {
+  /* width: 192px;*/
+  display: flex;
+}
+
+.list-left > p {
+  display: inline-block;
+  font-size: 17px;
+  font-weight: 500;
+  border-radius: 999px;
+  background-color: #eba6aa;
+  height: 44px;
+  padding: 8px 15px;
+}
+
+.list-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.list-right-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.list-right-wrap > p {
+  font-size: 16px;
+  font-weight: 400;
+}
+.list-right-wrap > p:first-child {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* skills */
+.skills-wrap {
+  flex: 1.2;
+  background-color: #ffffff;
+  border: 3px solid #41390e;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.skills {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.skills::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #eba6aa;
+  margin-top: 10px;
+}
+.skills-list-wrap {
+  display: flex;
+  gap: 30px;
+}
+
+.HardSkills,
+.SoftSkills {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.HardSkills-wrap,
+.SoftSkills-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.HardSkills-list,
+.SoftSkills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.HardSkills-list > li,
+.SoftSkills-list > li {
+  /* border-radius: 30px; */
+  border-radius: 999px;
+  border: 2px solid #f28c8c;
+  padding: 7px 20px;
+  font-size: 17px;
+  flex-direction: column;
+}
+
+/* 하단 구역 */
+.bottom-area {
+  display: flex;
+  gap: 50px;
+  width: 100%;
+}
+
+.Hobbies-wrap {
+  flex: 1;
+  background-color: #ffffff;
+  border: 3px solid #41390e;
+  padding: 50px;
+  gap: 35px;
+  display: flex;
+  flex-direction: column;
+}
+
+.Hobbies {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.Hobbies::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #eba6aa;
+  margin-top: 10px;
+}
+
+.Hobbies-list {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.Hobbies-item {
+  gap: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.Hobbies-item-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Hobbies-item-img svg {
+  width: 70px;
+  height: 70px;
+}
+
+.Hobbies-item p {
+  font-size: 20px;
+  font-weight: 500;
+  width: 120px;
+  text-align: center;
+}
+.Contact-wrap {
+  flex: 0.5;
+  background-color: #ffffff;
+  border: 3px solid #41390e;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.Contact {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+.Contact::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #eba6aa;
+  margin-top: 10px;
+}
+.Contact-list-wrap {
+  display: flex;
+}
+.Contact-list {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 20px;
+}
+
+.Contact-item {
+  display: flex;
+  gap: 30px;
+}
+
+.Contact-item svg {
+  width: 30px;
+  height: 30px;
+}
+
+.Contact-item p {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* -------------------반응형 디자인------------------- */
