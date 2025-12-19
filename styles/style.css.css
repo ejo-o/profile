@@ -87,6 +87,7 @@ body {
 .education-wrap {
   flex: 1;
   display: flex;
+  min-width: 515.4px;
   background-color: #ffffff;
   border: 3px solid #41390e;
   padding: 50px;
@@ -115,20 +116,22 @@ body {
 .education-list {
   display: flex;
   flex: 1;
-  gap: 60px;
+  /* gap: 40px; */
 }
 
 .list-left {
-  /* width: 192px;*/
-  display: flex;
+  flex-shrink: 0;
+  width: 110px;
 }
 
 .list-left > p {
-  display: inline-block;
-  font-size: 17px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
   font-weight: 500;
   border-radius: 999px;
-  background-color: #eba6aa;
+  background-color: #ffd7d8;
   height: 44px;
   padding: 8px 15px;
 }
@@ -146,18 +149,49 @@ body {
   gap: 8px;
 }
 
-.list-right-wrap > p {
-  font-size: 16px;
-  font-weight: 400;
-}
 .list-right-wrap > p:first-child {
   font-size: 20px;
   font-weight: 700;
+  position: relative;
+  padding-left: 50px;
+  padding-top: 5px;
+}
+
+.list-right-wrap > p:last-child {
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  padding-left: 40px;
+}
+
+.list-right-wrap > p:first-child::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  transform: translateY(-35%);
+  background: center / 100% 100% no-repeat
+    url(../assets/img/분홍\ 고양이발바닥\ 1.svg);
+}
+
+.list-right-wrap > p:last-child::before {
+  content: "";
+  width: 2px;
+  height: 110%;
+  border-radius: 2px;
+  background-color: #eba6aa;
+  position: absolute;
+  top: 50%;
+  left: 19px;
+  transform: translateY(-40%);
 }
 
 /* skills */
 .skills-wrap {
-  flex: 1.2;
+  flex: 1;
   background-color: #ffffff;
   border: 3px solid #41390e;
   padding: 50px;
@@ -326,5 +360,3 @@ body {
   font-size: 18px;
   font-weight: 500;
 }
-
-/* -------------------반응형 디자인------------------- */
