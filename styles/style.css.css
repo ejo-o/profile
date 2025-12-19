@@ -161,7 +161,7 @@ body {
   font-size: 16px;
   font-weight: 400;
   position: relative;
-  padding-left: 40px;
+  padding-left: 50px;
 }
 
 .list-right-wrap > p:first-child::before {
@@ -171,7 +171,7 @@ body {
   border-radius: 50%;
   position: absolute;
   top: 50%;
-  left: 5px;
+  left: 10px;
   transform: translateY(-35%);
   background: center / 100% 100% no-repeat
     url(../assets/img/분홍\ 고양이발바닥\ 1.svg);
@@ -185,7 +185,7 @@ body {
   background-color: #eba6aa;
   position: absolute;
   top: 50%;
-  left: 19px;
+  left: 24px;
   transform: translateY(-40%);
 }
 
